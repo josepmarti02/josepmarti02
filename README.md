@@ -1,4 +1,4 @@
-## Hi there 👋
+## Perfil de Josep Martí Villalonga, graduado en Matemática Computacional
 
 <!--
 **josepmarti02/josepmarti02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
